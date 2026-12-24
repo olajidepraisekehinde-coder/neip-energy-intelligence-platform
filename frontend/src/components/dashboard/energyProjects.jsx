@@ -74,23 +74,23 @@ export default function EnergyProjects() {
                 </p>
             </div>
 
-            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-3 text-center">
                 <div className="rounded-xl border border-slate-200 bg-white p-5">
-                    <p className="text-sm text-slate-500">Total Projects</p>
+                    <p className="text-sm text-slate-500 font-bold">Total Projects</p>
                     <h3 className="mt-2 text-2xl font-bold text-slate-900">
                         {projects.length}
                     </h3>
                 </div>
 
                 <div className="rounded-xl border border-slate-200 bg-white p-5">
-                    <p className="text-sm text-slate-500">Project Types</p>
+                    <p className="text-sm text-slate-500 font-bold">Project Types</p>
                     <h3 className="mt-2 text-2xl font-bold text-slate-900">
                         {new Set(projects.map((project) => project.projectType)).size}
                     </h3>
                 </div>
 
                 <div className="rounded-xl border border-slate-200 bg-white p-5">
-                    <p className="text-sm text-slate-500">States Covered</p>
+                    <p className="text-sm text-slate-500 font-bold">States Covered</p>
                     <h3 className="mt-2 text-2xl font-bold text-slate-900">
                         {new Set(projects.map((project) => project.state?.stateName).filter(Boolean)).size}
                     </h3>
@@ -130,8 +130,7 @@ export default function EnergyProjects() {
                             {filteredProjects.map((project) => (
                                 <tr
                                     key={project.id}
-                                    className="border-b border-slate-100 last:border-0 hover:bg-slate-50"
-                                >
+                                    className="border-b border-slate-100 last:border-0 hover:bg-slate-50"  >
                                     <td className="px-4 py-4 font-medium text-slate-800">
                                         <div className="flex items-center gap-2">
                                             <FolderKanban size={17} className="text-emerald-600" />

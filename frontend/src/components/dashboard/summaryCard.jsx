@@ -55,13 +55,13 @@ export default function SummaryCards({ summary, loading = false }) {
                 return (
                     <div
                         key={card.title}
-                        className="rounded-bl-2xl rounded-tr-4xl  bg-slate-950 text-white p-5 shadow-2xl transition hover:-translate-y-1 hover:shadow-md">
+                        className="rounded-bl-4xl rounded-tr-4xl bg-slate-950 text-white p-5 shadow-2xl transition hover:-translate-y-1 hover:shadow-md">
                         <div className="flex items-center justify-between">
                             <p className="text-lg font-serif font-medium text-white">
                                 {card.title}
                             </p>
 
-                            <div className="rounded-xl bg-emerald-50 p-2.5">
+                            <div className="rounded-xl bg-emerald-50 p-1.5">
                                 <Icon size={19} className="text-black" />
                             </div>
                         </div>
