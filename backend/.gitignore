@@ -1,0 +1,22 @@
+node_modules/
+.env
+
+uploads/datasets/*
+!uploads/datasets/.gitkeep
+
+uploads/boundaries/*
+!uploads/boundaries/nigeria-regions.geojson
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+dist-ssr/
+
+# Logs
+logs/
+*.log
+
+# Environment files
+.env.*
